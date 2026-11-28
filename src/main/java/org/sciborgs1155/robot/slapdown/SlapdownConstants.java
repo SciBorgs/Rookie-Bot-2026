@@ -38,12 +38,13 @@ public class SlapdownConstants {
 
   public static final DCMotor GEARBOX = DCMotor.getKrakenX44(1);
   // 14 -> 60
-  public static final double GEARING = 1.0 / ((14.0 / 60) * (14.0 / 60) * (16.0 / 36)); // ratio of gearing
+  public static final double GEARING =
+      1.0 / ((14.0 / 60) * (14.0 / 60) * (16.0 / 36)); // ratio of gearing
   public static final double MOI = 0.21; // moment of inertia
   public static final Distance LENGTH = Inches.of(14.684065);
   public static final Angle MIN_ANGLE = Degrees.of(5.216360);
   public static final Angle MAX_ANGLE = Degrees.of(66.609146);
   public static final Angle START_ANGLE = MAX_ANGLE;
 
-  public static final Angle POSITION_TOLERANCE = Radians.of(0.8);
+  public static final Angle POSITION_TOLERANCE = Radians.of(0.2);
 }
