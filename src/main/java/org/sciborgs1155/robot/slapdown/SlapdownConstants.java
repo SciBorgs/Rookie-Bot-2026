@@ -17,13 +17,13 @@ import edu.wpi.first.units.measure.Voltage;
 public class SlapdownConstants {
   public static final Current CURRENT_LIMIT = Amps.of(30);
 
-  public static final double P = 20.1;
-  public static final double I = 5.3;
-  public static final double D = 1;
+  public static final double P = 10.0;
+  public static final double I = 0;
+  public static final double D = 1.0;
 
   public static final double S = 0;
-  public static final double V = 0;
-  public static final double G = 0.7;
+  public static final double V = 0.66;
+  public static final double G = 0.56;
   public static final double A = 0;
 
   public static final Velocity<VoltageUnit> RAMP_RATE = Volts.of(0.5).per(Second);
@@ -38,7 +38,7 @@ public class SlapdownConstants {
 
   public static final DCMotor GEARBOX = DCMotor.getKrakenX44(1);
   // 14 -> 60
-  public static final double GEARING = (14 / 60) * (14 / 60) * (16 / 36); // ratio of gearing
+  public static final double GEARING = 1.0 / ((14.0 / 60) * (14.0 / 60) * (16.0 / 36)); // ratio of gearing
   public static final double MOI = 0.21; // moment of inertia
   public static final Distance LENGTH = Inches.of(14.684065);
   public static final Angle MIN_ANGLE = Degrees.of(5.216360);

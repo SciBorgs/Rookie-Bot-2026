@@ -6,8 +6,6 @@ import static org.sciborgs1155.lib.LoggingUtils.log;
 import static org.sciborgs1155.robot.Constants.TUNING;
 import static org.sciborgs1155.robot.slapdown.SlapdownConstants.*;
 
-import java.util.Optional;
-
 import com.ctre.phoenix6.SignalLogger;
 import edu.wpi.first.epilogue.Logged;
 import edu.wpi.first.epilogue.NotLogged;
@@ -22,6 +20,7 @@ import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine;
 import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine.Config;
 import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine.Direction;
 import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine.Mechanism;
+import java.util.Optional;
 import org.sciborgs1155.lib.Tuning;
 import org.sciborgs1155.robot.Robot;
 
@@ -188,7 +187,6 @@ public class Slapdown extends SubsystemBase implements AutoCloseable {
     log(
         "/Robot/slapdown/command",
         Optional.ofNullable(getCurrentCommand()).map(Command::getName).orElse("none"));
-
   }
 
   @Override

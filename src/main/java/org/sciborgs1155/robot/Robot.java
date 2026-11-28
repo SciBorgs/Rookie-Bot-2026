@@ -208,8 +208,6 @@ public class Robot extends CommandRobot {
     operator.x().whileTrue(slapdown.extend());
     // TODO: Add any additional bindings.
 
-
-
   }
 
   /**
