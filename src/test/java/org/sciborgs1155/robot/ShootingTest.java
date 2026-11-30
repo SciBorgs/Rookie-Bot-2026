@@ -62,12 +62,12 @@ public class ShootingTest {
     Pose3d robotPose = new Pose3d(drive.pose());
 
     double[] shotVel =
-    BasketballVisualizer.shotVelocity(
-        params.rads() * ShooterConstants.RADIUS.in(Meters),
-        Math.PI / 2 - params.hoodAngle(),
-        params.driveAngle() - robotPose.getRotation().getZ(),
-        robotPose
-      );
+      BasketballVisualizer.shotVelocity(
+          params.rads() * ShooterConstants.RADIUS.in(Meters),
+          Math.PI / 2 - params.hoodAngle(),
+          params.driveAngle() - robotPose.getRotation().getZ(),
+          robotPose
+        );
 
     BasketballVisualizer visualizer =
         new BasketballVisualizer(() -> shotVel, () -> robotPose, ChassisSpeeds::new);
